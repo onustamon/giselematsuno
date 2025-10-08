@@ -22,7 +22,7 @@ int main(){
     float pib2 = 26.64220;
     int pontos2 = 25;
     float densidade2 = populacao2 / area2;
-    float percapita2 = (pib * 1000000000) / populacao2;
+    float percapita2 = (pib2 * 1000000000) / populacao2;
 
     //exibindo nome da carta 1
 
@@ -85,6 +85,47 @@ int main(){
     //exibindo pib per capita da carta 2
     printf ("PIB per Capita: %.2f reais\n", percapita2);
 
+    //comparando população
+    if (populacao > populacao2){
+        printf("A cidade %s venceu. \n", nome);
+    } else {
+        printf("A cidade %s venceu. \n", nome2);
+    }
+
+    //comparando area
+    if(area > area2){
+        printf("A cidade %s venceu. \n", nome);
+    } else {
+        printf("A cidade %s venceu. \n", nome2);
+    }
+
+    //comparando pib
+    if(pib > pib2) {
+        printf("A cidade %s venceu. \n", nome);
+    } else {
+        printf("A cidade %s venceu. \n", nome2);
+    }
+
+    //comparando pontos turisticos
+    if(pontos > pontos2) {
+        printf("A cidade %s venceu. \n", nome);
+    } else {
+        printf("A cidade %s venceu. \n", nome2);
+    }
+
+    //comparando densidade demografica
+    if (densidade < densidade2) {
+        printf("A cidade %s venceu. \n", nome);
+    } else {
+        printf("A cidade %s venceu. \n", nome2);
+    }
+
+    //comparando pib per capita
+    if(percapita > percapita2) {
+        printf(" A cidade %s venceu. \n", nome);
+    } else {
+        printf("A cidade %s venceu. \n", nome2);
+    }
 
     return 0;
 
